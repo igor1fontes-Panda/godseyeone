@@ -1,20 +1,22 @@
 # God's Eye One
 
-**FONTES AI — Project placeholder / repository bootstrap**
+**FONTES AI — Republicação do God's Eye View**
 
-Este repositório está actualmente vazio. Na auditoria de 30/11/2026 não foram encontrados código, manifests, testes, workflows ou deployment associado que permitam confirmar uma implementação.
+Este repositório foi criado vazio em 30/11/2026. O produto activo com este nome é o **God's Eye View**.
 
-O propósito exacto, a relação com God's Eye X e a arquitectura permanecem por confirmar. Não assumir que são o mesmo produto nem duplicar componentes sem uma decisão de arquitectura.
+- **App publicada:** https://god-s-eye-view-rhiwk7.freebuff.site (200)
+- **Código do núcleo:** https://github.com/igor1fontes-Panda/NEXUS-AUTONOMOUS-CORE
+- **Fork com a documentação do globo e do Jarvis:** https://github.com/igor1fontes-Panda/gods-eye-x
 
-## Estado
-- Código: não identificado.
-- Stack: não confirmada.
-- Dados e integrações: não confirmados.
-- Testes/deployment: não identificados.
-- Prontidão: não validada.
+## O que a app faz
 
-## Próximo passo
-Identificar a origem do projecto, clarificar a relação com outros produtos FONTES AI e só depois aprovar uma estrutura de implementação.
+Globo 3D com camadas de dados reais (avoes, navios, satélites, meteorologia, câmaras, trânsito), Jarvis como companheiro sempre visível, Ultron, perfil para telemóveis com pouca RAM e voz sem chave pelo browser (Web Speech API).
+
+## Estado — 25/12/2026
+
+- App publicada, versão 0.4.0, a responder 200.
+- Este repositório não tem código próprio. A decisão de arquitectura é manter o código em `NEXUS-AUTONOMOUS-CORE` e `gods-eye-x`.
 
 ---
+
 FONTES AI — Technology & Innovation Portfolio 2026
